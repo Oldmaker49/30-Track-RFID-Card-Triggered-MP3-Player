@@ -1,9 +1,11 @@
+
 # 30-Track-RFID-Card-Triggered-MP3-Player
 Plays up to 30 audio files each one triggered by presenting a pre-programmed RFID card.  
 PLATFORM: Arduino Uno and Arduino IDE  
 CODE: RFID_CARD_TRIGGERED_MP3_PLAYER_V1.0.ino  
 November 2026  
 by Oldmaker49  
+<img width="682" height="739" alt="MP3 PLAYER copy" src="https://github.com/user-attachments/assets/8f75fda6-9a83-4fcd-8bdd-4f170418b782" />
 
 ## INTRODUCTION
 The RFID PLAYER enables mp3 (or wav) audio files to be played when standard RFID cards are touched on the device.  
