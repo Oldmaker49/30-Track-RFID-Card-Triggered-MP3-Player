@@ -64,8 +64,8 @@ Click the STOP/RESET button to exit PROGAM MODE and start playing tracks.
 If 30 cards have been programmed the unit will automatically stop programming and enter PLAY MODE
 
 ### 4. ORGANISING AUDIO FILES ON THE SD CARD  
-The audio files of the tracks to be played are held on the SD card. Make sure that file numbers match the order in which the cards were programmed. i.e. the first card to be programmed will play file 00001.mp3 the second card to be programmed will play file 00002.mp3 etc.
-The file 00031.mp3 (provided in the build) should always be stored on the SD card. It is a short blank track selected when the currently playing track is to be terminated before it has finished playing.
+The audio files of the tracks to be played are held on the SD card. Make sure that file numbers match the order in which the cards were programmed. i.e. the first card to be programmed will play file 00001.mp3 the second card to be programmed will play file 00002.mp3 etc.  
+#### IMPORTANT The file 00031.mp3 (provided in the build) should always be stored on the SD card. It is a short blank track selected when the currently playing track is to be terminated before it has finished playing.
 Power off the unit before removing the memory card power up the unit after re-inserting.
 
 ### 5. RANDOM PLAY  
