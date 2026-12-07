@@ -16,7 +16,10 @@ The player is also able to play the stored files in random order.
 
 ## HARDWARE  
 MPU: Arduino UNO or any ATmega328P development board.  
+
 MP3 player: DY - HV20T - 8 input Triggerable with audio amplifier. (see DY-HV20T- 8 input triggered MP3 Player.pdf)
+<img width="992" height="509" alt="DY-HV20T MP3 Player" src="https://github.com/user-attachments/assets/f53c4e76-547d-4acd-ba2c-4fe257c973c7" />
+
 RFID  card reader: RC 522 RFID card reader breakout module 
 for use with RFID Cards ISO 14443A 13.56MHz M1 S50.  
 Audio file storage: Micro SD card up to 32GB.  
